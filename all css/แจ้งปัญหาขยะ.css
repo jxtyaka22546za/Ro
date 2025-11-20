@@ -1,0 +1,121 @@
+body {
+    font-family: "Noto Sans Kanit", sans-serif;
+    margin: 0;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #e0f7fa;
+    border-bottom: 1px solid #cceef2;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 1em;
+    transition: color 0.4s ease-out, transform 0.4s ease-out;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    color: #000;
+    font-weight: 600;
+    color: #000;
+    font-weight: 600;
+    transform: translateY(-2px);
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.form-title {
+    background-color: #ffffff;
+    color: #333;
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    font-size: 1.1em;
+    font-weight: 500;
+    margin-bottom: 35px;
+}
+
+form {
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 1em;
+    color: #333;
+    font-weight: 500;
+}
+
+.form-group input[type="text"],
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1em;
+    font-family: 'Kanit', sans-serif;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input[type="file"] {
+    font-size: 0.95em;
+    font-family: 'Kanit', sans-serif;
+}
+
+.submit-btn {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-family: 'Kanit', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 40%;
+    transition: background-color 0.2s;
+    margin: auto;
+}
+
+.submit-btn:hover {
+    background-color: #0b5ed7;
+}
+
+.submit-btn span {
+    font-size: 1.2em;
+}
